@@ -1,12 +1,12 @@
 /* =========================================================
-   PolyGuno site script
+   PolyGno site script
    ▼ 公開前にここを設定してください
    ========================================================= */
 const CONFIG = {
-  // お問い合わせの送信先メールアドレス（例: "info@polyguno.jp"）
+  // お問い合わせの送信先メールアドレス（例: "info@polygno.jp"）
   contactEmail: "",
   // 挑戦状の答え（大文字小文字は区別しません）
-  puzzleAnswers: ["GUNO", "グノ", "ぐの"],
+  puzzleAnswers: ["GNO", "グノ", "ぐの"],
 };
 
 (() => {
@@ -97,7 +97,7 @@ const CONFIG = {
     if (!v) { pRes.className = "puzzle__result ng"; pRes.textContent = "答えを入力してください。"; return; }
     if (CONFIG.puzzleAnswers.map(norm).includes(v)) {
       pRes.className = "puzzle__result ok";
-      pRes.textContent = "正解！ 4+3=7→G、6+6+5+4=21→U、5+5+4=14→N、5×3=15→O。Poly に続く名前の後半です。メンバー応募フォームの「合言葉」欄に書いてくれたら、ちょっといいことがあるかも。";
+      pRes.textContent = "正解！ 4+3=7→G、5+5+4=14→N、5×3=15→O。Poly に続く名前の後半です。メンバー応募フォームの「合言葉」欄に書いてくれたら、ちょっといいことがあるかも。";
       puzzle.classList.add("solved");
     } else {
       pRes.className = "puzzle__result ng";
@@ -153,7 +153,7 @@ const CONFIG = {
     if (type === "join") { add("興味のあるポジション", "role"); add("合言葉", "passcode"); }
     lines.push("", form.elements.message.value.trim());
     const body = lines.join("\n");
-    const subject = `[PolyGuno] ${labels[type]}（${form.elements.name.value.trim()}様）`;
+    const subject = `[PolyGno] ${labels[type]}（${form.elements.name.value.trim()}様）`;
 
     form.querySelector(".confirm")?.remove();
     const box = document.createElement("div");
