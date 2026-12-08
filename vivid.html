@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="ja" class="vivid">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <title>PolyGno（ポリグノ）｜謎解き制作サークル</title>
+  <meta name="description" content="謎解き制作サークル PolyGno（ポリグノ）公式サイト。イベント・学園祭・企業研修向けの謎解き制作のご依頼、新メンバー募集はこちら。">
+  <meta property="og:title" content="PolyGno（ポリグノ）｜謎解き制作サークル">
+  <meta property="og:description" content="解ける瞬間を、設計する。謎解き制作サークル PolyGno 公式サイト。">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0e0724">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,4 56,18 56,46 32,60 8,46 8,18' fill='%230b0d12' stroke='%23f2c14e' stroke-width='4'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%23f2c14e' font-family='sans-serif' font-weight='700'%3E%3F%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Unbounded:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へスキップ</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="top">
+    <div class="header__inner">
+      <a href="#top" class="logo" aria-label="PolyGno トップへ">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true">
+          <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" fill="none" stroke="currentColor" stroke-width="4"/>
+          <polygon points="32,18 45,40 19,40" fill="none" stroke="currentColor" stroke-width="3" opacity=".55"/>
+          <circle cx="32" cy="33" r="3.5" fill="currentColor"/>
+        </svg>
+        <span class="logo__text">PolyGno</span>
+      </a>
+      <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+      <nav class="nav" id="nav" aria-label="メインメニュー">
+        <a href="#about">About</a>
+        <a href="#works">Works</a>
+        <a href="#request">ご依頼</a>
+        <a href="#join">メンバー募集</a>
+        <a href="#challenge">挑戦状</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="nav__cta">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow mono"><span class="dot"></span>MYSTERY &amp; PUZZLE CREATORS</p>
+        <h1 class="hero__title">
+          <span class="scramble" data-text="PolyGno">PolyGno</span>
+          <span class="hero__kana">ポリグノ</span>
+        </h1>
+        <p class="hero__lead">解ける瞬間を、<br class="sp">設計する。</p>
+        <p class="hero__sub">
+          わたしたちは、謎解きを「つくる」サークルです。<br>
+          ひらめきが走る一瞬のために、物語と仕掛けと体験を、ひとつずつ組み上げています。
+        </p>
+        <div class="hero__cta">
+          <a href="#request" class="btn btn--primary">謎解き制作を依頼する<span class="btn__arrow">→</span></a>
+          <a href="#join" class="btn btn--ghost">メンバーになる</a>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <svg viewBox="0 0 400 400" class="poly-stage">
+          <g class="ring ring--1"><polygon points="200,30 347,115 347,285 200,370 53,285 53,115"/></g>
+          <g class="ring ring--2"><polygon points="200,80 320,248 80,248"/></g>
+          <g class="ring ring--3"><polygon points="200,110 290,200 200,290 110,200"/></g>
+          <g class="ring ring--4"><polygon points="200,140 257,181 235,248 165,248 143,181"/></g>
+          <circle cx="200" cy="200" r="6" class="core"/>
+          <text x="200" y="214" class="qmark">?</text>
+        </svg>
+        <div class="hero__cipher mono">
+          <span>△+□ = ?</span><span>⬠×3 = ?</span><span>01 / 26</span>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll mono" aria-label="下へスクロール">SCROLL<span></span></a>
+    </section>
+
+    <!-- ===================== TICKER ===================== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track mono">
+        <span>周遊型謎解き</span><span>◆</span><span>ホール公演</span><span>◆</span><span>オンライン謎</span><span>◆</span><span>学園祭企画</span><span>◆</span><span>企業研修</span><span>◆</span><span>販促キャンペーン</span><span>◆</span>
+        <span>周遊型謎解き</span><span>◆</span><span>ホール公演</span><span>◆</span><span>オンライン謎</span><span>◆</span><span>学園祭企画</span><span>◆</span><span>企業研修</span><span>◆</span><span>販促キャンペーン</span><span>◆</span>
+      </div>
+    </div>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="sec-head__num mono">01 / ABOUT</p>
+          <h2 class="sec-head__title">PolyGno とは</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal">
+            <p class="about__lead">
+              Poly（多くの）× Gnosis（知）。<br>
+              <strong>多様な視点が集まると、謎はもっと面白くなる。</strong>
+            </p>
+            <p>
+              PolyGno は、謎解きの「制作」を軸に活動するクリエイターサークルです。
+              謎を考える人、物語を書く人、デザインする人、当日の運営を回す人——
+              得意分野の異なるメンバーが、多角形の頂点のように集まって、ひとつの体験をつくっています。
+            </p>
+            <p>
+              自主公演の企画から、イベント・学園祭・企業様からの制作依頼まで。
+              「解けた！」の瞬間に生まれる熱狂を、もっと多くの人へ届けることがわたしたちの目標です。
+            </p>
+          </div>
+
+          <ul class="stats reveal">
+            <!-- ※数値はサンプルです。実際の数値に差し替えてください -->
+            <li><span class="stats__num" data-count="48">0</span><span class="stats__unit">作品</span><span class="stats__label">制作した謎・公演</span></li>
+            <li><span class="stats__num" data-count="12000">0</span><span class="stats__unit">人+</span><span class="stats__label">累計参加者</span></li>
+            <li><span class="stats__num" data-count="32">0</span><span class="stats__unit">名</span><span class="stats__label">在籍メンバー</span></li>
+            <li><span class="stats__num" data-count="95">0</span><span class="stats__unit">%</span><span class="stats__label">依頼主様の満足度</span></li>
+          </ul>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar reveal">
+            <p class="pillar__icon mono">▲</p>
+            <h3>Create — 制作する</h3>
+            <p>オリジナルの謎・ストーリー・アートワークをすべて自社制作。紙1枚の謎から大規模公演まで対応します。</p>
+          </article>
+          <article class="pillar reveal">
+            <p class="pillar__icon mono">■</p>
+            <h3>Perform — 届ける</h3>
+            <p>自主公演やイベント出展を定期開催。当日の受付・進行・ヒント対応まで、メンバー自ら運営します。</p>
+          </article>
+          <article class="pillar reveal">
+            <p class="pillar__icon mono">⬟</p>
+            <h3>Grow — 磨き合う</h3>
+            <p>制作勉強会、テストプレイ、他団体の作品研究。互いのアイデアを批評し合い、作り手として成長します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WORKS ===================== -->
+    <section class="section section--alt" id="works">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="sec-head__num mono">02 / WORKS</p>
+          <h2 class="sec-head__title">制作実績</h2>
+          <p class="sec-head__desc">これまでに手がけた作品の一部をご紹介します。</p>
+        </header>
+
+        <!-- ※以下の実績はサンプルです。実際の作品・画像に差し替えてください -->
+        <div class="works">
+          <article class="work reveal">
+            <div class="work__thumb work__thumb--a"><span class="mono">FIELD</span></div>
+            <div class="work__body">
+              <p class="work__meta mono">2026 / 周遊型 / 学園祭</p>
+              <h3>消えた時計塔の鍵</h3>
+              <p>キャンパス全体を舞台にした周遊型謎解き。2日間で約1,800名が参加。</p>
+            </div>
+          </article>
+          <article class="work reveal">
+            <div class="work__thumb work__thumb--b"><span class="mono">HALL</span></div>
+            <div class="work__body">
+              <p class="work__meta mono">2026 / ホール公演 / 自主制作</p>
+              <h3>七角形の密室</h3>
+              <p>60分制限のチーム対抗公演。全6回公演、成功率12%の高難度作。</p>
+            </div>
+          </article>
+          <article class="work reveal">
+            <div class="work__thumb work__thumb--c"><span class="mono">ONLINE</span></div>
+            <div class="work__body">
+              <p class="work__meta mono">2025 / オンライン / Web</p>
+              <h3>ノイズの向こう側</h3>
+              <p>ブラウザで遊べる無料謎。SNSで拡散され、累計プレイ数5,000件を突破。</p>
+            </div>
+          </article>
+          <article class="work reveal">
+            <div class="work__thumb work__thumb--d"><span class="mono">BIZ</span></div>
+            <div class="work__body">
+              <p class="work__meta mono">2025 / 企業研修 / 受託</p>
+              <h3>チーム謎会議</h3>
+              <p>新入社員研修向けのチームビルディング謎。対話と役割分担が自然に生まれる設計。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REQUEST ===================== -->
+    <section class="section" id="request">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="sec-head__num mono">03 / REQUEST</p>
+          <h2 class="sec-head__title">謎解き制作のご依頼</h2>
+          <p class="sec-head__desc">
+            イベントの目玉企画に、集客施策に、研修やレクリエーションに。<br>
+            目的・規模・ご予算に合わせて、企画から当日運営までワンストップでお手伝いします。
+          </p>
+        </header>
+
+        <h3 class="sub-title reveal"><span class="mono">A.</span> 対応できる案件</h3>
+        <div class="services">
+          <article class="service reveal">
+            <span class="service__tag mono">EVENT</span>
+            <h4>イベント・学園祭</h4>
+            <p>文化祭、商業施設、地域イベントでの周遊型・設置型謎解き。集客と回遊を同時に生み出します。</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag mono">TRAINING</span>
+            <h4>企業研修・社内イベント</h4>
+            <p>チームビルディング、新人研修、懇親会向け。協力・論理思考・コミュニケーションを体感で学べます。</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag mono">PROMOTION</span>
+            <h4>販促・PRキャンペーン</h4>
+            <p>商品やサービスの魅力を謎に織り込み、「解く体験」を通じてブランドを記憶に残します。</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag mono">ONLINE</span>
+            <h4>オンライン・Web謎</h4>
+            <p>ブラウザ／SNS／配信で遊べる謎。場所を問わず、全国の参加者に届けられます。</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag mono">PAPER</span>
+            <h4>紙謎・冊子・グッズ</h4>
+            <p>持ち帰り謎キット、パンフレット掲載用の謎、ノベルティなど、印刷物での制作。</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag mono">SUPPORT</span>
+            <h4>監修・テストプレイ</h4>
+            <p>既存企画の難易度調整、矛盾チェック、テストプレイによる品質向上のお手伝い。</p>
+          </article>
+        </div>
+
+        <h3 class="sub-title reveal"><span class="mono">B.</span> ご依頼の流れ</h3>
+        <ol class="flow">
+          <li class="flow__step reveal">
+            <span class="flow__num mono">01</span>
+            <h4>お問い合わせ</h4>
+            <p>フォームから日程・規模・ご予算の目安をお送りください。<strong>2営業日以内</strong>にご返信します。</p>
+          </li>
+          <li class="flow__step reveal">
+            <span class="flow__num mono">02</span>
+            <h4>ヒアリング</h4>
+            <p>オンラインで目的や参加者層、会場条件を詳しく伺います（無料）。</p>
+          </li>
+          <li class="flow__step reveal">
+            <span class="flow__num mono">03</span>
+            <h4>企画提案・お見積り</h4>
+            <p>コンセプト案とお見積りをご提示。ご納得いただけるまで調整します。</p>
+          </li>
+          <li class="flow__step reveal">
+            <span class="flow__num mono">04</span>
+            <h4>制作・テストプレイ</h4>
+            <p>謎・物語・デザインを制作。複数回のテストプレイで難易度を最適化します。</p>
+          </li>
+          <li class="flow__step reveal">
+            <span class="flow__num mono">05</span>
+            <h4>納品・当日運営</h4>
+            <p>データ／印刷物で納品。ご希望に応じて当日の運営スタッフも派遣します。</p>
+          </li>
+          <li class="flow__step reveal">
+            <span class="flow__num mono">06</span>
+            <h4>振り返り</h4>
+            <p>参加データやアンケートをもとに、成果をレポートとしてお渡しします。</p>
+          </li>
+        </ol>
+
+        <h3 class="sub-title reveal"><span class="mono">C.</span> 料金の目安</h3>
+        <!-- ※料金は仮の目安です。実際の料金体系に合わせて修正してください -->
+        <div class="plans">
+          <article class="plan reveal">
+            <p class="plan__name mono">LIGHT</p>
+            <h4>ライトプラン</h4>
+            <p class="plan__price">¥30,000<span>〜</span></p>
+            <ul>
+              <li>紙1枚〜数問の小謎</li>
+              <li>SNS・冊子・Web掲載用</li>
+              <li>制作期間 2〜3週間</li>
+            </ul>
+          </article>
+          <article class="plan plan--featured reveal">
+            <p class="plan__badge mono">POPULAR</p>
+            <p class="plan__name mono">STANDARD</p>
+            <h4>スタンダードプラン</h4>
+            <p class="plan__price">¥150,000<span>〜</span></p>
+            <ul>
+              <li>周遊型／設置型の謎解き一式</li>
+              <li>ストーリー・デザイン込み</li>
+              <li>制作期間 1.5〜2ヶ月</li>
+            </ul>
+          </article>
+          <article class="plan reveal">
+            <p class="plan__name mono">CUSTOM</p>
+            <h4>フルオーダー</h4>
+            <p class="plan__price">要相談</p>
+            <ul>
+              <li>ホール公演・大型企画</li>
+              <li>当日運営スタッフ派遣</li>
+              <li>企業研修パッケージ</li>
+            </ul>
+          </article>
+        </div>
+        <p class="note reveal">※ 料金は内容・規模・印刷物の有無・運営人数により変動します。まずはお気軽にご相談ください。<br>※ 学生団体・非営利団体様向けの割引もございます。</p>
+
+        <div class="cta-band reveal">
+          <p>「こんなことできる？」というご相談だけでも大歓迎です。</p>
+          <a href="#contact" class="btn btn--primary" data-tab="request">制作を相談する<span class="btn__arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== JOIN ===================== -->
+    <section class="section section--alt" id="join">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="sec-head__num mono">04 / JOIN US</p>
+          <h2 class="sec-head__title">新メンバー募集</h2>
+          <p class="sec-head__desc">
+            謎を「解く側」から「つくる側」へ。<br>
+            経験は問いません。謎解きが好きな気持ちがあれば、それが一番の才能です。
+          </p>
+        </header>
+
+        <div class="join">
+          <div class="join__roles">
+            <h3 class="sub-title reveal"><span class="mono">A.</span> 活躍できるポジション</h3>
+            <ul class="roles">
+              <li class="role reveal"><span class="role__shape mono">△</span><div><h4>謎制作</h4><p>問題・ギミック・ひらめきの設計</p></div></li>
+              <li class="role reveal"><span class="role__shape mono">□</span><div><h4>シナリオ</h4><p>世界観・物語・キャラクター</p></div></li>
+              <li class="role reveal"><span class="role__shape mono">⬠</span><div><h4>デザイン</h4><p>ビジュアル・紙面・グッズ</p></div></li>
+              <li class="role reveal"><span class="role__shape mono">⬡</span><div><h4>運営・広報</h4><p>当日進行・SNS・渉外</p></div></li>
+              <li class="role reveal"><span class="role__shape mono">◯</span><div><h4>エンジニア</h4><p>Web謎・アプリ・演出システム</p></div></li>
+            </ul>
+          </div>
+
+          <div class="join__info reveal">
+            <h3 class="sub-title"><span class="mono">B.</span> 募集要項</h3>
+            <!-- ※募集条件はサークルの実態に合わせて修正してください -->
+            <dl class="spec">
+              <div><dt>対象</dt><dd>謎解きが好きな方（年齢・経験不問）</dd></div>
+              <div><dt>活動頻度</dt><dd>月2回の定例会（オンライン＋対面）<br>※ 制作期間中は各チームで調整</dd></div>
+              <div><dt>活動場所</dt><dd>都内の会議室／Discord</dd></div>
+              <div><dt>費用</dt><dd>年会費あり（詳細は面談時にご案内）</dd></div>
+              <div><dt>兼部・掛け持ち</dt><dd>大歓迎。自分のペースで参加できます</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <h3 class="sub-title reveal"><span class="mono">C.</span> 入部までの流れ</h3>
+        <ol class="steps">
+          <li class="reveal"><span class="mono">STEP 1</span><h4>エントリー</h4><p>フォームから簡単なプロフィールを送信</p></li>
+          <li class="reveal"><span class="mono">STEP 2</span><h4>入部謎</h4><p>PolyGno特製の謎に挑戦（解けなくてもOK！）</p></li>
+          <li class="reveal"><span class="mono">STEP 3</span><h4>カジュアル面談</h4><p>オンラインで30分ほどお話しします</p></li>
+          <li class="reveal"><span class="mono">STEP 4</span><h4>体験参加</h4><p>定例会やテストプレイを実際に体験</p></li>
+          <li class="reveal"><span class="mono">STEP 5</span><h4>入部</h4><p>ようこそ PolyGno へ！</p></li>
+        </ol>
+
+        <div class="voices">
+          <!-- ※メンバーの声はサンプルです -->
+          <figure class="voice reveal">
+            <blockquote>「解くのは好きだけど作れるかな…」と不安でしたが、先輩が丁寧に教えてくれて、半年後には自分の謎が公演に採用されました。</blockquote>
+            <figcaption class="mono">— 謎制作担当 / 入部1年目</figcaption>
+          </figure>
+          <figure class="voice reveal">
+            <blockquote>デザインで関われる場所を探していました。参加者が自分の作った紙面を見て「綺麗！」と言ってくれる瞬間が最高です。</blockquote>
+            <figcaption class="mono">— デザイン担当 / 入部2年目</figcaption>
+          </figure>
+        </div>
+
+        <div class="cta-band reveal">
+          <p>見学・体験参加だけでもOK。まずは気軽にエントリーを。</p>
+          <a href="#contact" class="btn btn--primary" data-tab="join">エントリーする<span class="btn__arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHALLENGE ===================== -->
+    <section class="section challenge" id="challenge">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="sec-head__num mono">05 / CHALLENGE</p>
+          <h2 class="sec-head__title">PolyGno からの挑戦状</h2>
+          <p class="sec-head__desc">ここまで読んでくれたあなたへ。小さな謎をひとつ。</p>
+        </header>
+
+        <div class="puzzle reveal">
+          <p class="puzzle__q">図形が示す <strong>アルファベット3文字</strong> を答えよ。</p>
+          <div class="puzzle__rows">
+            <div class="puzzle__row"><span class="mono idx">1</span>
+              <svg viewBox="0 0 40 40"><rect x="6" y="6" width="28" height="28"/></svg><span class="op">+</span>
+              <svg viewBox="0 0 40 40"><polygon points="20,5 36,34 4,34"/></svg>
+            </div>
+            <div class="puzzle__row"><span class="mono idx">2</span>
+              <svg viewBox="0 0 40 40"><polygon points="20,4 36,16 30,35 10,35 4,16"/></svg><span class="op">+</span>
+              <svg viewBox="0 0 40 40"><polygon points="20,4 36,16 30,35 10,35 4,16"/></svg><span class="op">+</span>
+              <svg viewBox="0 0 40 40"><rect x="6" y="6" width="28" height="28"/></svg>
+            </div>
+            <div class="puzzle__row"><span class="mono idx">3</span>
+              <svg viewBox="0 0 40 40"><polygon points="20,4 36,16 30,35 10,35 4,16"/></svg><span class="op">×</span><span class="mono num">3</span>
+            </div>
+          </div>
+
+          <details class="puzzle__hint">
+            <summary class="mono">HINT</summary>
+            <p>図形の「角の数」を数えてみよう。その数は、アルファベットの何番目？</p>
+          </details>
+
+          <form class="puzzle__form" autocomplete="off">
+            <label for="answer" class="visually-hidden">答え</label>
+            <input id="answer" name="answer" type="text" maxlength="12" placeholder="答えを入力" class="mono" inputmode="latin">
+            <button type="submit" class="btn btn--primary">解答する</button>
+          </form>
+          <p class="puzzle__result" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWS ===================== -->
+    <section class="section section--alt" id="news">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="sec-head__num mono">06 / NEWS</p>
+          <h2 class="sec-head__title">お知らせ</h2>
+        </header>
+        <!-- ※お知らせはサンプルです -->
+        <ul class="news">
+          <li class="reveal"><time class="mono" datetime="2026-12-01">2026.12.01</time><span class="news__tag">募集</span><p>2027年春 新メンバー募集を開始しました。</p></li>
+          <li class="reveal"><time class="mono" datetime="2026-11-15">2026.11.15</time><span class="news__tag">公演</span><p>新作ホール公演「七角形の密室」再演が決定しました。</p></li>
+          <li class="reveal"><time class="mono" datetime="2026-10-20">2026.10.20</time><span class="news__tag">実績</span><p>学園祭向け周遊謎「消えた時計塔の鍵」を制作しました。</p></li>
+          <li class="reveal"><time class="mono" datetime="2026-09-01">2026.09.01</time><span class="news__tag">お知らせ</span><p>公式サイトをリニューアルしました。</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="sec-head reveal">
+          <p class="sec-head__num mono">07 / FAQ</p>
+          <h2 class="sec-head__title">よくあるご質問</h2>
+        </header>
+
+        <div class="faq-group reveal">
+          <p class="faq-group__label mono">ご依頼について</p>
+          <details class="faq"><summary>予算が少なくても依頼できますか？</summary><p>はい。ご予算に合わせて謎の規模や納品形式をご提案します。まずはご希望の金額感をお聞かせください。</p></details>
+          <details class="faq"><summary>どのくらい前に依頼すれば間に合いますか？</summary><p>小規模な謎で約1ヶ月前、周遊型など一式の制作では2〜3ヶ月前のご相談をおすすめしています。お急ぎの場合もご相談ください。</p></details>
+          <details class="faq"><summary>遠方での開催にも対応できますか？</summary><p>データ納品・オンライン謎であれば全国対応可能です。当日運営スタッフの派遣は、交通費・宿泊費を別途頂戴する場合がございます。</p></details>
+          <details class="faq"><summary>参加者が謎解き初心者ばかりでも大丈夫ですか？</summary><p>もちろんです。参加者層に合わせて難易度とヒント設計を調整します。子ども向け・ファミリー向けの制作実績もございます。</p></details>
+        </div>
+
+        <div class="faq-group reveal">
+          <p class="faq-group__label mono">入部について</p>
+          <details class="faq"><summary>謎を作った経験がなくても入れますか？</summary><p>大歓迎です。メンバーの多くが未経験からのスタートです。制作勉強会や先輩とのペア制作で、基礎から学べます。</p></details>
+          <details class="faq"><summary>入部謎が解けなかったら不合格ですか？</summary><p>いいえ。入部謎は「PolyGnoの謎を楽しんでもらう」ためのもので、合否には関係ありません。</p></details>
+          <details class="faq"><summary>忙しい時期は休めますか？</summary><p>はい。参加ペースは自由です。制作プロジェクトごとに参加するかどうかを選べる仕組みになっています。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section section--alt" id="contact">
+      <div class="container container--narrow">
+        <header class="sec-head reveal">
+          <p class="sec-head__num mono">08 / CONTACT</p>
+          <h2 class="sec-head__title">お問い合わせ</h2>
+          <p class="sec-head__desc">ご依頼・エントリー・取材など、お気軽にご連絡ください。</p>
+        </header>
+
+        <form class="contact reveal" id="contact-form" novalidate>
+          <fieldset class="contact__tabs" role="radiogroup" aria-label="お問い合わせ種別">
+            <legend class="visually-hidden">お問い合わせ種別</legend>
+            <label><input type="radio" name="type" value="request" checked><span>制作のご依頼</span></label>
+            <label><input type="radio" name="type" value="join"><span>メンバー応募</span></label>
+            <label><input type="radio" name="type" value="other"><span>その他</span></label>
+          </fieldset>
+
+          <div class="contact__grid">
+            <div class="field">
+              <label for="f-name">お名前 <em>必須</em></label>
+              <input id="f-name" name="name" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="f-email">メールアドレス <em>必須</em></label>
+              <input id="f-email" name="email" type="email" required autocomplete="email">
+            </div>
+
+            <!-- 依頼用 -->
+            <div class="field" data-for="request">
+              <label for="f-org">団体・会社名</label>
+              <input id="f-org" name="organization" type="text" autocomplete="organization">
+            </div>
+            <div class="field" data-for="request">
+              <label for="f-kind">ご依頼内容</label>
+              <select id="f-kind" name="kind">
+                <option value="">選択してください</option>
+                <option>イベント・学園祭</option>
+                <option>企業研修・社内イベント</option>
+                <option>販促・PRキャンペーン</option>
+                <option>オンライン・Web謎</option>
+                <option>紙謎・冊子・グッズ</option>
+                <option>監修・テストプレイ</option>
+                <option>その他・未定</option>
+              </select>
+            </div>
+            <div class="field" data-for="request">
+              <label for="f-date">開催予定時期</label>
+              <input id="f-date" name="date" type="text" placeholder="例：2027年4月頃">
+            </div>
+            <div class="field" data-for="request">
+              <label for="f-budget">ご予算の目安</label>
+              <select id="f-budget" name="budget">
+                <option value="">選択してください</option>
+                <option>〜5万円</option>
+                <option>5〜15万円</option>
+                <option>15〜50万円</option>
+                <option>50万円〜</option>
+                <option>未定・相談したい</option>
+              </select>
+            </div>
+
+            <!-- 応募用 -->
+            <div class="field" data-for="join" hidden>
+              <label for="f-role">興味のあるポジション</label>
+              <select id="f-role" name="role">
+                <option value="">選択してください</option>
+                <option>謎制作</option>
+                <option>シナリオ</option>
+                <option>デザイン</option>
+                <option>運営・広報</option>
+                <option>エンジニア</option>
+                <option>まだ決めていない</option>
+              </select>
+            </div>
+            <div class="field" data-for="join" hidden>
+              <label for="f-code">合言葉（挑戦状の答え）</label>
+              <input id="f-code" name="passcode" type="text" placeholder="解けた方だけ！" class="mono">
+            </div>
+
+            <div class="field field--full">
+              <label for="f-msg">内容 <em>必須</em></label>
+              <textarea id="f-msg" name="message" rows="6" required placeholder="ご相談内容・自己紹介などをご自由にお書きください"></textarea>
+            </div>
+          </div>
+
+          <label class="agree"><input type="checkbox" name="agree" required> <span><a href="#privacy">個人情報の取り扱い</a>に同意する</span></label>
+
+          <button type="submit" class="btn btn--primary btn--block">送信内容を確認して送る<span class="btn__arrow">→</span></button>
+          <p class="contact__status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="sns reveal">
+          <p class="mono">FOLLOW US</p>
+          <!-- ※各SNSのURLを差し替えてください -->
+          <a href="#" aria-label="X（旧Twitter）">X</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+          <a href="#" aria-label="Discord">Discord</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo">
+          <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true">
+            <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" fill="none" stroke="currentColor" stroke-width="4"/>
+            <polygon points="32,18 45,40 19,40" fill="none" stroke="currentColor" stroke-width="3" opacity=".55"/>
+            <circle cx="32" cy="33" r="3.5" fill="currentColor"/>
+          </svg>
+          <span class="logo__text">PolyGno</span>
+        </a>
+        <p class="footer__tag">解ける瞬間を、設計する。</p>
+      </div>
+      <nav class="footer__nav" aria-label="フッターメニュー">
+        <a href="#about">About</a><a href="#works">Works</a><a href="#request">ご依頼</a>
+        <a href="#join">メンバー募集</a><a href="#faq">FAQ</a><a href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
+    <div class="container footer__privacy" id="privacy">
+      <details>
+        <summary class="mono">PRIVACY POLICY — 個人情報の取り扱いについて</summary>
+        <p>PolyGno（以下「当サークル」）は、お問い合わせ・応募フォームでいただいた個人情報を、ご連絡・ご依頼対応・選考のためにのみ利用し、法令に基づく場合を除き、ご本人の同意なく第三者へ提供いたしません。個人情報の開示・訂正・削除のご希望は、お問い合わせフォームよりご連絡ください。</p>
+      </details>
+    </div>
+    <p class="footer__copy mono">© <span id="year">2026</span> PolyGno. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

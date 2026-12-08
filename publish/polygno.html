@@ -440,6 +440,155 @@ p { margin: 0; }
   html { scroll-behavior: auto; }
 }
 
+/* =========================================================
+   VIVID palette — <html class="vivid">
+   Deep violet ground, "many colors" for Poly: each section
+   gets its own accent; gradients on CTAs and key frames.
+   ========================================================= */
+html.vivid {
+  --ink: #0e0724;
+  --panel: #180d38;
+  --panel-2: #22124c;
+  --line: rgba(196, 170, 255, 0.14);
+  --line-strong: rgba(196, 170, 255, 0.3);
+  --text: #f7f2ff;
+  --muted: #b9addb;
+  --pink: #ff3d8b;
+  --orange: #ff7a3d;
+  --yellow: #ffd23f;
+  --cyan: #2ee6ff;
+  --lime: #8dff5a;
+  --violet: #9b5cff;
+  --accent: var(--pink);
+  --accent-ink: #1a0820;
+  --grad: linear-gradient(100deg, var(--pink), var(--orange) 50%, var(--yellow));
+  --grad-cool: linear-gradient(120deg, var(--pink), var(--violet) 45%, var(--cyan));
+}
+html.vivid :is(body, section) { --accent-soft: color-mix(in srgb, var(--accent) 16%, transparent); }
+html.vivid #about { --accent: var(--pink); }
+html.vivid #works { --accent: var(--cyan); }
+html.vivid #request { --accent: var(--yellow); }
+html.vivid #join { --accent: var(--lime); }
+html.vivid #challenge { --accent: var(--pink); }
+html.vivid #news { --accent: var(--cyan); }
+html.vivid #faq { --accent: var(--violet); }
+html.vivid #contact { --accent: var(--yellow); }
+
+html.vivid body {
+  background-image:
+    radial-gradient(circle at 8% 6%, rgba(255, 61, 139, 0.28), transparent 38%),
+    radial-gradient(circle at 92% 22%, rgba(46, 230, 255, 0.22), transparent 36%),
+    radial-gradient(circle at 70% 78%, rgba(155, 92, 255, 0.28), transparent 42%),
+    radial-gradient(circle at 12% 92%, rgba(255, 210, 63, 0.16), transparent 40%),
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: auto, auto, auto, auto, 56px 56px, 56px 56px;
+}
+html.vivid body::before { background: var(--ink); }
+html.vivid .header { background: rgba(14, 7, 36, 0.78); }
+html.vivid .logo { color: var(--pink); }
+
+/* Buttons */
+html.vivid .btn--primary, html.vivid .nav .nav__cta {
+  background: var(--grad); color: var(--accent-ink); background-size: 160% 100%; transition: background-position .4s, transform .2s;
+}
+html.vivid .btn--primary:hover, html.vivid .nav .nav__cta:hover { background: var(--grad); background-size: 160% 100%; background-position: 100% 0; color: var(--accent-ink); }
+html.vivid .btn--ghost:hover { border-color: var(--cyan); color: var(--cyan); }
+
+/* Hero */
+html.vivid .scramble { background: linear-gradient(100deg, var(--pink) 0%, var(--orange) 35%, var(--yellow) 60%, var(--cyan) 100%); -webkit-background-clip: text; background-clip: text; }
+html.vivid .dot { background: var(--lime); box-shadow: 0 0 14px var(--lime); }
+html.vivid .poly-stage { filter: drop-shadow(0 0 10px rgba(255, 61, 139, 0.45)); }
+html.vivid .ring--1 polygon { stroke: var(--cyan); stroke-width: 2.5; opacity: .9; }
+html.vivid .ring--2 polygon { stroke: var(--pink); stroke-width: 3; }
+html.vivid .ring--3 polygon { stroke: var(--yellow); stroke-width: 2.5; opacity: 1; }
+html.vivid .ring--4 polygon { stroke: var(--lime); stroke-width: 2; opacity: .9; }
+html.vivid .qmark { fill: var(--yellow); }
+html.vivid .hero__cipher span:nth-child(1) { color: var(--pink); border-color: rgba(255,61,139,.4); }
+html.vivid .hero__cipher span:nth-child(2) { color: var(--yellow); border-color: rgba(255,210,63,.4); }
+html.vivid .hero__cipher span:nth-child(3) { color: var(--cyan); border-color: rgba(46,230,255,.4); }
+html.vivid .hero__scroll span { background: linear-gradient(var(--pink), transparent); }
+
+/* Ticker becomes a color band */
+html.vivid .ticker { background: linear-gradient(90deg, var(--pink), var(--violet) 50%, var(--cyan)); border: 0; }
+html.vivid .ticker__track { color: #fff; font-weight: 600; }
+html.vivid .ticker__track span:nth-child(even) { color: var(--yellow); }
+
+/* Sections */
+html.vivid .section--alt { background: linear-gradient(180deg, rgba(24, 13, 56, 0.9), rgba(24, 13, 56, 0.7)); }
+html.vivid .sec-head__title { background: linear-gradient(100deg, var(--text) 55%, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* About */
+html.vivid .stats { background: var(--panel); }
+html.vivid .stats__num { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+html.vivid .stats li:nth-child(2) .stats__unit { color: var(--cyan); }
+html.vivid .stats li:nth-child(3) .stats__unit { color: var(--yellow); }
+html.vivid .stats li:nth-child(4) .stats__unit { color: var(--lime); }
+html.vivid .pillar:nth-child(1) .pillar__icon { color: var(--pink); }
+html.vivid .pillar:nth-child(2) .pillar__icon { color: var(--cyan); }
+html.vivid .pillar:nth-child(3) .pillar__icon { color: var(--yellow); }
+html.vivid .pillar { transition: background .3s; }
+html.vivid .pillar:hover { background: var(--panel); }
+
+/* Works */
+html.vivid .work__thumb--a::before { background: conic-gradient(from 200deg at 40% 50%, var(--pink), var(--orange), var(--yellow), var(--pink)); opacity: .85; }
+html.vivid .work__thumb--b::before { background: radial-gradient(circle at 70% 30%, var(--cyan), transparent 55%), radial-gradient(circle at 25% 75%, var(--violet), transparent 60%), var(--panel-2); opacity: 1; }
+html.vivid .work__thumb--c::before { background: repeating-linear-gradient(0deg, rgba(255,255,255,.08) 0 2px, transparent 2px 6px), linear-gradient(135deg, var(--violet), var(--pink)); opacity: 1; }
+html.vivid .work__thumb--d::before { background: linear-gradient(135deg, var(--lime), var(--cyan) 55%, var(--violet)); opacity: .85; }
+html.vivid .work:hover { border-color: var(--accent); box-shadow: 0 12px 40px -12px color-mix(in srgb, var(--accent) 55%, transparent); }
+
+/* Request */
+html.vivid .service:nth-child(6n+1) .service__tag { color: var(--pink); }
+html.vivid .service:nth-child(6n+2) .service__tag { color: var(--orange); }
+html.vivid .service:nth-child(6n+3) .service__tag { color: var(--yellow); }
+html.vivid .service:nth-child(6n+4) .service__tag { color: var(--lime); }
+html.vivid .service:nth-child(6n+5) .service__tag { color: var(--cyan); }
+html.vivid .service:nth-child(6n+6) .service__tag { color: var(--violet); }
+html.vivid .service:hover { border-color: var(--accent); }
+html.vivid .flow__num { border: 0; background: var(--grad); color: var(--accent-ink); }
+html.vivid .flow__step::before { background: linear-gradient(90deg, var(--pink), var(--yellow)); opacity: .6; }
+html.vivid .plan--featured {
+  border: 1.5px solid transparent;
+  background: linear-gradient(var(--ink), var(--ink)) padding-box, var(--grad) border-box;
+  box-shadow: 0 20px 60px -20px rgba(255, 61, 139, 0.5);
+}
+html.vivid .plan__badge { background: var(--grad); }
+html.vivid .cta-band {
+  border: 1.5px solid transparent;
+  background: linear-gradient(var(--panel), var(--panel)) padding-box, var(--grad-cool) border-box;
+}
+
+/* Join */
+html.vivid .role:nth-child(1) .role__shape { color: var(--pink); }
+html.vivid .role:nth-child(2) .role__shape { color: var(--orange); }
+html.vivid .role:nth-child(3) .role__shape { color: var(--yellow); }
+html.vivid .role:nth-child(4) .role__shape { color: var(--lime); }
+html.vivid .role:nth-child(5) .role__shape { color: var(--cyan); }
+html.vivid .steps li:last-child { border: 1.5px solid transparent; background: linear-gradient(var(--ink), var(--ink)) padding-box, var(--grad) border-box; }
+html.vivid .voice:nth-child(2) { border-left-color: var(--cyan); }
+
+/* Challenge */
+html.vivid .challenge { background: radial-gradient(ellipse at 50% 0%, rgba(255, 61, 139, 0.22), transparent 60%); }
+html.vivid .puzzle {
+  border: 1.5px solid transparent;
+  background: linear-gradient(var(--panel), var(--panel)) padding-box, var(--grad-cool) border-box;
+}
+html.vivid .puzzle::before { border-color: var(--pink); }
+html.vivid .puzzle::after { border-color: var(--cyan); }
+html.vivid .puzzle__row svg rect { stroke: var(--cyan); }
+html.vivid .puzzle__row svg polygon { stroke: var(--yellow); }
+html.vivid .puzzle.solved { box-shadow: 0 0 0 2px var(--lime), 0 0 80px rgba(141, 255, 90, 0.25); }
+html.vivid .puzzle__result.ok { color: var(--lime); }
+
+/* Contact & misc */
+html.vivid .contact__tabs input:checked + span { background: var(--grad); }
+html.vivid .confirm { border-color: var(--cyan); background: rgba(46, 230, 255, 0.06); }
+html.vivid .confirm h3 { color: var(--cyan); }
+html.vivid .sns a:hover { border-color: var(--pink); color: var(--pink); }
+html.vivid .footer { background: var(--ink); border-top: 0; box-shadow: inset 0 2px 0 0 transparent; position: relative; }
+html.vivid .footer::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--pink), var(--orange), var(--yellow), var(--lime), var(--cyan), var(--violet)); }
+html.vivid .footer__nav a:hover { color: var(--cyan); }
+
 </style>
 
   <a class="skip" href="#main">本文へスキップ</a>

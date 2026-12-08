@@ -12,3 +12,10 @@ body=body.replace('<script src="script.js"></script>','<script>\n'+js+'\n</scrip
 out='\n'.join([title,*metas,*fonts,'<style>\n'+css+'\n</style>',body])
 (root/'publish'/'polygno.html').write_text(out,encoding='utf-8')
 print(len(out))
+
+# Vivid variant: same page, <html class="vivid">
+vivid=html.replace('<html lang="ja">','<html lang="ja" class="vivid">',1)
+vivid=vivid.replace('<meta name="theme-color" content="#0b0d12">','<meta name="theme-color" content="#0e0724">')
+vivid=vivid.replace('<title>PolyGno（ポリグノ）','<title>PolyGno（ポリグノ）',1)
+(root/'vivid.html').write_text(vivid,encoding='utf-8')
+print('vivid.html written', 'class="vivid"' in vivid)
