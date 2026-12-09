@@ -9,7 +9,8 @@ title='<title>PolyGno</title>'
 fonts=re.findall(r'<link rel="preconnect"[^>]*>|<link href="https://fonts[^>]*>',head)
 metas=re.findall(r'<meta name="(?:description|claude:viewport-fit-sides)"[^>]*>',head)
 body=body.replace('<script src="script.js"></script>','<script>\n'+js+'\n</script>')
-out='\n'.join([title,*metas,*fonts,'<style>\n'+css+'\n</style>',body])
+pre=['<script>document.documentElement.classList.add("vivid")</script>'] if 'class="vivid"' in html else []
+out='\n'.join([*pre,title,*metas,*fonts,'<style>\n'+css+'\n</style>',body])
 (root/'publish'/'polygno.html').write_text(out,encoding='utf-8')
 print(len(out))
 
