@@ -36,7 +36,7 @@ const CONFIG = {
   const scr = document.querySelector(".scramble");
   if (scr && !reduced) {
     const final = scr.dataset.text;
-    const glyphs = "△□◇⬠⬡?!#01ABXYZ";
+    const glyphs = "△□◇⬠⬡○☆?!#0123456789";
     let frame = 0;
     const total = 36;
     const tick = () => {
